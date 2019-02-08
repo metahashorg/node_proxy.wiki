@@ -6,7 +6,7 @@ sudo dpkg -i metahash-proxy_1.4.deb
 ```
 As a result, proxy will be installed in `/opt/proxy`
 
-3. Add your private key to `/opt/proxy/private_key` file. Please note, config file is already configured for the main-net.
+3. Add your private key to `/opt/proxy/private_key` file in HEX format. Please note, config file is already configured for the main-net.
 
 4. Start proxy
 ```shell
