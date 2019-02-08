@@ -1,8 +1,8 @@
 ## Installing metahash proxy from .deb package on Ubuntu
 
-1. Download файл `metahash-proxy_1.4.deb` from последнего релиза по ссылке: https://github.com/metahashorg/node_proxy/releases
-2. Убедитесь, что папка `/opt/proxy` пуста или отсутствует 
-2. Install `sudo dpkg -i metahash-proxy_1.4.deb`. В результате Proxy will be installed in `/opt/proxy`
-3. Add your private key to `/opt/proxy/private_key` file. Обратите внимание, конфигурационный файл уже настроен для main-сети.
-4. Start proxy with `cd /opt/proxy/proxy.sh start`
+1. Download `metahash-proxy_1.4.deb` file from the last release by following the link: https://github.com/metahashorg/node_proxy/releases
+2. Make sure that `/opt/proxy` folder is empty or there is no this folder.
+3. Install `sudo dpkg -i metahash-proxy_1.4.deb`. As a result, proxy will be installed in `/opt/proxy`
+4. Add your private key to `/opt/proxy/private_key` file. Please note, config file is already configured for the main-net.
+5. Start proxy with `cd /opt/proxy/proxy.sh start`
 
