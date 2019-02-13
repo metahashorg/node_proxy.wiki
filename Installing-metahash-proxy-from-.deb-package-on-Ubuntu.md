@@ -10,6 +10,6 @@ As a result, proxy will be installed in `/opt/proxy`
 
 4. Start proxy
 ```shell
-cd /opt/proxy/proxy.sh start
+cd /opt/proxy ; ./proxy.sh start
 ```
 
