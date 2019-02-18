@@ -2,12 +2,12 @@ Get precompiled binary (`proxy`) for ubuntu 14/16/18 here.
 
 You'll also have to add:
 
-1. proxy_key file with private key in HEX format
+1. **proxy_key file** with private key in HEX format
 ```shell
 $ cat proxy_key
 0x30770211110420f9a9054ca699c38de747e9f6626fb3d4d87b4d02ef111e8e284d7f8e018afd6da00a06082a8648ce3d030107a14403420004886d9fe32423473984eb0c6782c69e64d08e33c1c89c74d3925dab93c73aff72b670f482e2f753f9f7811198f37abe8fa873d8afc665a5801a183246cc999dcс
 ```
-2.  proxy_config file, e.g:
+2.  **proxy_config file**, e.g:
 ```shell
 net-main
 X.X.X.X 9999 256
@@ -23,7 +23,7 @@ where
 
 `256` - connections amount, it may vary from 1 to any amount allowed for this verif.
 
-3. startup script - start_test.sh
+3. **startup script** - start_test.sh
 ```shell
 $ cat start_test.sh ./proxy proxy_key proxy_config 9999 1000000 > proxy.log &
 ```
