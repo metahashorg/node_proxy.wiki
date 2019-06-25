@@ -54,6 +54,7 @@
 none
 ### Returns
 `version` - версия прокси ноды
+
 `address` - адрес прокси ноды
 
 ### Example
