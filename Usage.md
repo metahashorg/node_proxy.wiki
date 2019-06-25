@@ -7,7 +7,7 @@
 # API Reference
 
 ## mhc_send
-Метод позволяет отправить транзакцию в соответствии с указанными параметрами
+This method allows to send transaction in accordance with specified params.
 ### Parameters
 `to` - recipient wallet address in HEX format
 
@@ -17,11 +17,11 @@
 
 `nonce` - number of outgoing transactions from the address at the time of this transaction, i.e. = count_spent + 1
 
-`data` - данные, прикрепленные к транзакции
+`data` - data attached to transaction
 
-`pubkey` - публичный ключ отправителя
+`pubkey` - sender’s public key
 
-`sign` - подпись транзакции
+`sign` - transaction signature
 
 ### Returns
 `hash` - hash транзакции
@@ -49,13 +49,13 @@
 ```
 
 ## getinfo
-Метод возвращает текущую информацию о прокси ноде
+This method returns current info on proxy node.
 ### Parameters
 none
 ### Returns
-`version` - версия прокси ноды
+`version` - proxy node version 
 
-`address` - адрес прокси ноды
+`address` - proxy node address
 
 ### Example
 ```shell
