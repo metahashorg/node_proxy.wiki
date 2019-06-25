@@ -13,7 +13,7 @@ This method allows to send transaction in accordance with specified params.
 
 `value` - amount of transfer
 
-`fee` - комиссия
+`fee` - commission fee
 
 `nonce` - number of outgoing transactions from the address at the time of this transaction, i.e. = count_spent + 1
 
@@ -24,7 +24,7 @@ This method allows to send transaction in accordance with specified params.
 `sign` - transaction signature
 
 ### Returns
-`hash` - hash транзакции
+`hash` - transaction hash
 ### Example
 ```shell
 // Request
