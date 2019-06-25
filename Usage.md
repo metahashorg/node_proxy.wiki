@@ -7,15 +7,22 @@
 # API Reference
 
 ## mhc_send
-Метод позволяет отправить транзакция в соответствии с указанными параметрами
+Метод позволяет отправить транзакцию в соответствии с указанными параметрами
 ### Parameters
-        "to": "'$send_to'",
-        "value": "'$amount'",
-        "fee": "'$fee'",
-        "nonce": "'$nonce'",
-        "data": "'$dataHex'",
-        "pubkey": "'$pubkey_der_16'",
-        "sign": "'$signed'"
+`to` - recipient wallet address in HEX format
+
+`value` - amount of transfer
+
+`fee` - комиссия
+
+`nonce` - number of outgoing transactions from the address at the time of this transaction, i.e. = count_spent + 1
+
+`data` - данные, прикрепленные к транзакции
+
+`pubkey` - публичный ключ отправителя
+
+`sign` - подпись транзакции
+
 ### Returns
 `hash` - hash транзакции
 ### Example
@@ -37,16 +44,17 @@
 
 // Result
 {
-	"hash": "0c2e3659f2...5f35cce655dcb6ef420"
+	"hash": "27853659f2...5f35cce655dcb6ef420"
 }
 ```
 
 ## getinfo
-Метод возвращает текущую информацию о ноде
+Метод возвращает текущую информацию о прокси ноде
 ### Parameters
 none
 ### Returns
-
+`version` - версия прокси ноды
+`address` - адрес прокси ноды
 
 ### Example
 ```shell
@@ -58,6 +66,7 @@ none
 
 // Result
 {
-	
+      "version": "...",
+      "address": "..."
 }
 ```
